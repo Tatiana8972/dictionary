@@ -1,0 +1,84 @@
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.full-page {
+  width: 1200px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.2);
+}
+
+.navigation {
+  width: 100%;
+}
+
+.navigation-link {
+  font-style: normal;
+  font-size: 64px;
+  font-family: Unbounded;
+  font-weight: 400;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  display: block;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.line {
+  color: black;
+  opacity: 24%;
+  size: 4px;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding: 0 120px;
+  margin: 0;
+}
+
+.search-word {
+  font-family: Inter;
+  font-size: 33px;
+  margin: 0;
+  margin-top: 77px;
+  width: 500px;
+  height: 55px;
+  border-color: #9D9898;
+  border-radius: 20px;
+  padding: 17px;
+  box-sizing: border-box;
+  margin-bottom: 51px;
+}
+
+.search-button {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3e%3cpath d='m87.468 89.883-2.127 2.127a6.019 6.019 0 0 1-8.514 0L59.799 74.988c-1.968-1.974-2.187-4.932-.843-7.236l-9.312-9.306c-5.007 3.714-11.184 5.937-17.895 5.937-16.62 0-30.093-13.473-30.093-30.093 0-16.623 13.473-30.096 30.093-30.096 16.623 0 30.093 13.473 30.093 30.096 0 7.737-2.94 14.769-7.74 20.1l9.105 9.105c2.304-1.341 5.262-1.125 7.23.849l17.028 17.022a6.025 6.025 0 0 1 .003 8.517zM54.264 34.167c0-12.465-10.107-22.569-22.572-22.569S9.12 21.699 9.12 34.167s10.104 22.569 22.569 22.569 22.575-10.104 22.575-22.569z'/%3e%3c/svg%3e");
+  background-position: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-size: 44px;
+  border-color: transparent;
+  background-color: transparent;
+  position: relative;
+  left: -65px;
+  top: 8px;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  opacity: 50%;
+}
